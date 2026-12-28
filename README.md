@@ -11,9 +11,13 @@ Black-Scholes assumes a stock has one fixed volatility and never gaps. Real mark
 
 ## The model
 
-$$\frac{dS}{S} = (r - \lambda k)\,dt + \sqrt{v}\,dW_1 + (e^J - 1)\,dN$$
+```math
+\frac{dS}{S} = (r - \lambda k)\,dt + \sqrt{v}\,dW_1 + (e^J - 1)\,dN
+```
 
-$$dv = \kappa(\theta - v)\,dt + \sigma\sqrt{v}\,dW_2, \qquad \mathrm{corr}(dW_1, dW_2) = \rho$$
+```math
+dv = \kappa(\theta - v)\,dt + \sigma\sqrt{v}\,dW_2, \qquad \mathrm{corr}(dW_1, dW_2) = \rho
+```
 
 | Symbol | Name in code | Meaning |
 |---|---|---|
